@@ -14,3 +14,5 @@ An interactive Excel dashboard designed to analyze data, monitor KPIs, and gener
 
 ## Author
 Data Science Student | Helwan National University
+## Dashboard Preview
+![Dashboard](dashboard.png)
